@@ -116,16 +116,16 @@ Pada contoh di bawah ini, kita visualisasikan metrik QC, dan menggunakannya untu
 Mari kita visualisasikan metrik QC dalam plot biola.
 
 ```{r}
-#| fig-width: 9
-#| fig-asp: 0.618
-
 # Visualisasikan metrik QC sebagai plot biola 
 VlnPlot(pbmc, features = c("nFeature_RNA", "nCount_RNA", "percent.mt"), 
         ncol = 3)
 ```
 
 ```{r}
-# FeatureScatter is typically used to visualize feature-feature relationships, but can be used
-# for anything calculated by the object, i.e. columns in object metadata, PC scores etc.
+# FeatureScatter is typically used to visualize feature-feature relationships, but can be used for anything calculated by the object, i.e. columns in object metadata, PC scores etc.
+
+#plot1 <- FeatureScatter(pbmc, feature1 = "nCount_RNA", feature2 = "percent.mt") 
+#plot2 <- FeatureScatter(pbmc, feature1 = "nCount_RNA", feature2 = "nFeature_RNA") 
+#plot1 + plot2
 
 ```
